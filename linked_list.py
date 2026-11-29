@@ -2,7 +2,7 @@
 
 
 class LinkedList:
-    class Node:  # Just a containder to store a value and address of the next container
+    class Node:  # Just a container to store a value and address of the next container
         def __init__(self, element):
             self.element = element
             self.next = None
