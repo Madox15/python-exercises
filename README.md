@@ -16,6 +16,9 @@ Python practice projects from my learning path.
 | `bisection_method.py`            | Finding approx. square root trough binary search                | freeCodeCamp lab                                                      |
 | `merge_sort.py`                  | Merge sort algorithm                                            | freeCodeCamp workshop                                                 |
 | `quick_sort.py`                  | Quick sort algorithm                                            | freeCodeCamp lab                                                      |
+| `selection_sort.py`              | Selection sort algorithm                                        | freeCodeCamp lab                                                      |
+| `luhn_algorithm.py`              | Credit card number validator algorithm                          | freeCodeCamp lab                                                      |
+| `hanoi_solver.py`                | Hanoi tower solving algorithm                                   | freeCodeCamp certification project (Scientific Computing with Python) |
 
 ## Running
 
